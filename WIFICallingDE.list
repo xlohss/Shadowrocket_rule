@@ -9,11 +9,3 @@ DOMAIN-SUFFIX,epdg.epc.mnc002.mcc262.pub.3gppnetwork.org
 DOMAIN-SUFFIX,epdg.epc.drz1.vodafone-ip.de
 IP-CIDR,139.7.117.0/24,no-resolve
 
-
-# E-Plus Germany
-DOMAIN-SUFFIX,epdg.epc.mnc004.mcc262.pub.3gppnetwork.org
-
-# Drillisch (1&1)
-DOMAIN-SUFFIX,epdg.epc.mnc042.mcc262.pub.3gppnetwork.org
-DOMAIN-SUFFIX,epdg.epc.mnc043.mcc262.pub.3gppnetwork.org
-
