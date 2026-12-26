@@ -1,0 +1,31 @@
+#!name=WIFICallingUK
+#!desc=英国 Wi-Fi Calling, 出口走 WIFICallingUK 策略组
+
+[Rule]
+# 地区检测
+DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com,WIFICallingUK
+
+# 端口代理
+AND,((GEOIP,GB),(AND,((PROTOCOL,UDP),(OR,((DEST-PORT,500),(DEST-PORT,4500)))))),WIFICallingUK
+
+# CTExcel UK
+DOMAIN-SUFFIX,epdg.epc.mnc033.mcc234.pub.3gppnetwork.org,WIFICallingUK
+DOMAIN-SUFFIX,mnc033.mcc234.jibecloud.net,WIFICallingUK
+DOMAIN-SUFFIX,se.sim.ct.ee.co.uk,WIFICallingUK
+IP-CIDR,31.94.76.0/28,WIFICallingUK,no-resolve
+IP-CIDR,31.94.0.0/16,WIFICallingUK,no-resolve
+
+# Vodafone UK
+DOMAIN-SUFFIX,epdg.epc.mnc015.mcc234.pub.3gppnetwork.org,WIFICallingUK
+DOMAIN-SUFFIX,epdg.vodafone.co.uk,WIFICallingUK
+IP-CIDR,88.82.11.0/24,WIFICallingUK,no-resolve
+IP-CIDR,148.252.188.96/32,WIFICallingUK,no-resolve
+
+# Giffgaff
+DOMAIN-SUFFIX,epdg.epc.mnc010.mcc234.pub.3gppnetwork.org,WIFICallingUK
+IP-CIDR,87.194.8.0/23,WIFICallingUK,no-resolve
+IP-CIDR,87.194.88.0/23,WIFICallingUK,no-resolve
+
+# 3UK
+DOMAIN-SUFFIX,epdg.epc.mnc020.mcc234.pub.3gppnetwork.org,WIFICallingUK
+IP-CIDR,185.153.237.0/24,WIFICallingUK,no-resolve
