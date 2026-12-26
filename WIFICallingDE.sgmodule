@@ -1,0 +1,14 @@
+#!name=Wi-Fi Calling DE
+#!desc=德国 Wi-Fi Calling, 出口走 WIFICallingDE 策略组
+
+[Rule]
+# 地区检测
+DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com,WIFICallingDE
+
+# 端口代理
+AND,((GEOIP,DE),(AND,((PROTOCOL,UDP),(OR,((DEST-PORT,500),(DEST-PORT,4500)))))),WIFICallingDE
+
+# Vodafone DE
+DOMAIN-SUFFIX,epdg.epc.mnc002.mcc262.pub.3gppnetwork.org,WIFICallingDE
+DOMAIN-SUFFIX,epdg.epc.drz1.vodafone-ip.de,WIFICallingDE
+IP-CIDR,139.7.117.0/24,WIFICallingDE,no-resolve
