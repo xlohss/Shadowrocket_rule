@@ -13,7 +13,6 @@ DOMAIN-SUFFIX,epdg.epc.mnc033.mcc234.pub.3gppnetwork.org,WIFICallingUK
 DOMAIN-SUFFIX,mnc033.mcc234.jibecloud.net,WIFICallingUK
 DOMAIN-SUFFIX,se.sim.ct.ee.co.uk,WIFICallingUK
 IP-CIDR,31.94.76.0/28,WIFICallingUK,no-resolve
-IP-CIDR,31.94.0.0/16,WIFICallingUK,no-resolve
 
 # Vodafone UK
 DOMAIN-SUFFIX,epdg.epc.mnc015.mcc234.pub.3gppnetwork.org,WIFICallingUK
