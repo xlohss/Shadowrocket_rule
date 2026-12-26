@@ -5,7 +5,6 @@ DOMAIN-SUFFIX,gspe1-ssl.ls.apple.com
 AND,((GEOIP,HK),(AND,((PROTOCOL,UDP),(OR,((DEST-PORT,500),(DEST-PORT,4500),(DEST-PORT,16384–16403))))))
 
 
-
 # 3HK 万能卡
 DOMAIN-SUFFIX,epdg.epc.mnc003.mcc454.pub.3gppnetwork.org
 DOMAIN-SUFFIX,wlan.three.com.hk
